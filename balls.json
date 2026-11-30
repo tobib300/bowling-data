@@ -1701,7 +1701,7 @@
    "name": "Cruise Control",
    "release": "2024-06-18",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -1726,7 +1726,7 @@
    "name": "Cruise GPT",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -1792,7 +1792,7 @@
    "name": "Cruise Wine Pearl",
    "release": "2023-10-24",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -1859,7 +1859,7 @@
    "name": "Duty Majesty",
    "release": "2024-11-05",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -1876,7 +1876,7 @@
    "name": "Duty Solid",
    "release": "2023-12-12",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -1974,7 +1974,7 @@
    "name": "Eternity Fusion",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -2065,7 +2065,7 @@
    "name": "Gear 300 Formula",
    "release": "2024-04-16",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -2379,7 +2379,7 @@
    "name": "HB (Honey Badger) Extreme 2024",
    "release": "2023-09-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -2507,7 +2507,7 @@
    "name": "HB (Honey Badger) Renewal",
    "release": "2024-07-23",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -2524,7 +2524,7 @@
    "name": "HB (Honey Badger) Ruddy",
    "release": "2024-10-01",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -2988,7 +2988,7 @@
    "name": "Reality GPT",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -3198,7 +3198,7 @@
    "release": "2025-10-14",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Hybrid Reactive",
    "kernNein": true,
    "layouts": []
@@ -3364,7 +3364,7 @@
    "name": "Wolverine Wrath",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -3469,7 +3469,7 @@
    "name": "Zen GPT",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -3517,7 +3517,7 @@
    "name": "Zen Re-Loaded",
    "release": "2024-03-12",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -3526,7 +3526,7 @@
    "name": "Zen Sage",
    "release": "2023-11-28",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -3585,7 +3585,7 @@
    "name": "ABS 60th Anniversary",
    "release": "2024-07-16",
    "src": "USBC",
-   "imgChecked": "2026-10-29"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -3872,14 +3872,14 @@
    "name": "Nanodesu Accu-Drive III",
    "release": "2023-10-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
    "name": "Nanodesu Accu-Drive IV",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -3991,14 +3991,14 @@
    "name": "Nanodesu Accu-Line Tour Premium VII",
    "release": "2023-10-31",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
    "name": "Nanodesu Accu-Line Tour Premium VIII",
    "release": "2024-09-10",
    "src": "USBC",
-   "imgChecked": "2026-10-29"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -4201,7 +4201,7 @@
    "name": "Nanodesu Max Grasp",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -4425,7 +4425,7 @@
    "name": "PRO-am Majority Ace",
    "release": "2024-07-09",
    "src": "USBC",
-   "imgChecked": "2026-10-29"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -4537,7 +4537,7 @@
    "name": "PRO-am Super Majority",
    "release": "2023-09-26",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -4656,7 +4656,7 @@
    "name": "Ultra Bend LV 4.0",
    "release": "2024-10-01",
    "src": "USBC",
-   "imgChecked": "2026-10-29"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -4670,7 +4670,7 @@
    "name": "Ultra Bend LV 6.0",
    "release": "2024-10-01",
    "src": "USBC",
-   "imgChecked": "2026-10-29"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "ABS",
@@ -5143,7 +5143,7 @@
    "name": "Black Titan Nirvana",
    "release": "2024-06-18",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -5395,7 +5395,7 @@
    "name": "Defender Aegis",
    "release": "2023-09-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -5520,7 +5520,7 @@
    "name": "Ethos Penetrate",
    "release": "2024-10-22",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -6316,7 +6316,7 @@
    "name": "Melee Jab Aqua",
    "release": "2024-01-09",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -6365,7 +6365,7 @@
    "name": "Melee Jab HK22",
    "release": "2024-10-08",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -6374,7 +6374,7 @@
    "name": "Melee Jab Lunatic Purple",
    "release": "2024-10-29",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -6880,7 +6880,7 @@
    "name": "Rhino Carbon-Lime-Silver",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -7038,7 +7038,7 @@
    "name": "Rhino Pro Black (2024)",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -7047,7 +7047,7 @@
    "name": "Rhino Pro Ivory",
    "release": "2024-10-08",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -7118,7 +7118,7 @@
    "name": "The House Viz-A-Ball",
    "release": "2024-10-22",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -7327,7 +7327,7 @@
    "name": "Ultimate Defender",
    "release": "2024-02-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -9274,7 +9274,7 @@
    "name": "Hero (Batman)",
    "release": "2023-12-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -9282,7 +9282,7 @@
    "name": "Hero (Flash)",
    "release": "2023-12-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -9290,7 +9290,7 @@
    "name": "Hero (Joker)",
    "release": "2023-12-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -9298,7 +9298,7 @@
    "name": "Hero (Superman)",
    "release": "2023-12-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -9306,7 +9306,7 @@
    "name": "Hero/S",
    "release": "2023-12-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -9433,7 +9433,7 @@
    "name": "Collision Disastrous",
    "release": "2024-10-08",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -9725,7 +9725,7 @@
    "name": "Hater",
    "release": "2024-03-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -10111,7 +10111,7 @@
    "name": "Primitiv8",
    "release": "2024-01-16",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -10713,7 +10713,7 @@
    "name": "Blood Angular One",
    "release": "2024-03-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -10826,7 +10826,7 @@
    "name": "Crush Red Urethane",
    "release": "2024-08-13",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -11194,7 +11194,7 @@
    "name": "Extreme Angular One Black-Blue-Light Blue",
    "release": "2024-09-10",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -11226,7 +11226,7 @@
    "name": "Fireball Purple/Gold",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "HK22 - GB 11.2 Pearl",
    "rg": 2.519,
@@ -11345,7 +11345,7 @@
    "name": "GB5 (Game Breaker 5)",
    "release": "2024-03-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -11526,7 +11526,7 @@
    "name": "Iron Angular One",
    "release": "2024-09-10",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -11682,7 +11682,7 @@
    "name": "Mission 4.5",
    "release": "2023-10-10",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -11772,7 +11772,7 @@
    "name": "Mission Signal",
    "release": "2024-10-29",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -12011,7 +12011,7 @@
    "name": "Pivot Dark",
    "release": "2024-09-17",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -12246,7 +12246,7 @@
    "release": "2026-04-28",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "HK22C² - Optimize Solid",
    "rg": 2.473,
    "diff": 0.053,
@@ -12529,7 +12529,7 @@
    "name": "The One Pluto",
    "release": "2024-03-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13195,7 +13195,7 @@
    "name": "Alien Impact Black/Silver",
    "release": "2024-05-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13294,7 +13294,7 @@
    "name": "Golden Alien",
    "release": "2024-08-27",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13311,7 +13311,7 @@
    "name": "Panther",
    "release": "2024-05-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13550,7 +13550,7 @@
    "name": "Anger Black-Red-Caramel",
    "release": "2024-11-05",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13668,7 +13668,7 @@
    "name": "Black Pearl Urethane Hammer (78D)",
    "release": "2023-12-12",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -13768,7 +13768,7 @@
    "name": "Black Widow 2.0 La Raza",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13794,7 +13794,7 @@
    "name": "Black Widow (3.0)",
    "release": "2024-01-09",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "HK22 - Aggression Solid",
    "rg": 2.5,
@@ -13810,7 +13810,7 @@
    "name": "Black Widow 3.0 Black-Sapphire",
    "release": "2024-02-27",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13819,7 +13819,7 @@
    "name": "Black Widow 3.0 Platinum",
    "release": "2024-05-14",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13828,7 +13828,7 @@
    "name": "Black Widow 3.0 Poison",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13837,7 +13837,7 @@
    "name": "Black Widow 3.0 Poison Black",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13846,7 +13846,7 @@
    "name": "Black Widow 3.0 Silver Pearl",
    "release": "2024-02-27",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -13938,7 +13938,7 @@
    "name": "Black Widow Clear (12-Hedron) All Colors",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -14204,7 +14204,7 @@
    "name": "Black Widow Night Breaker",
    "release": "2024-06-18",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -14417,7 +14417,7 @@
    "name": "Black Widow Toxin Hybrid",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -14487,7 +14487,7 @@
    "name": "Black Widow Urethane Black Pearl",
    "release": "2024-07-02",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Violent Reactive",
    "kernNein": true,
@@ -14509,7 +14509,7 @@
    "name": "Black Widow Urethane Blue (2024)",
    "release": "2024-04-23",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Violent Reactive",
    "kernNein": true,
@@ -14520,7 +14520,7 @@
    "name": "Black Widow Urethane Grey Solid",
    "release": "2024-07-02",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -14580,7 +14580,7 @@
    "name": "Black Widow Urethane Purple Solid",
    "release": "2024-07-02",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Violent Reactive",
    "kernNein": true,
@@ -14800,7 +14800,7 @@
    "name": "Effect Limited",
    "release": "2024-07-09",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -14867,7 +14867,7 @@
    "name": "Envy Revolution",
    "release": "2024-02-27",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -14923,7 +14923,7 @@
    "name": "Extreme Envy Gold Pearl",
    "release": "2024-07-16",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Envy CFI Solid",
    "rg": 2.479,
@@ -14940,7 +14940,7 @@
    "release": "2025-09-16",
    "src": "USBC",
    "imgChecked": "2026-11-29",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Envy CFI Solid",
    "rg": 2.479,
    "diff": 0.054,
@@ -15374,7 +15374,7 @@
    "name": "Magenta Solid Urethane Hammer",
    "release": "2024-02-27",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -15630,7 +15630,7 @@
    "name": "Purple Pearl Urethane Hammer (Korea)",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -15694,7 +15694,7 @@
    "name": "Raw Hammer Black/Blue/Orange",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -15704,7 +15704,7 @@
    "release": "2026-05-05",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Juiced Solid",
    "rg": 2.537,
    "diff": 0.038,
@@ -15725,7 +15725,7 @@
    "name": "Raw Hammer Black/Purple/Teal",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Juiced Pearl",
    "rg": 2.537,
@@ -15792,7 +15792,7 @@
    "release": "2026-05-05",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Juiced Pearl",
    "rg": 2.537,
    "diff": 0.038,
@@ -16575,7 +16575,7 @@
    "name": "Violent Effect",
    "release": "2024-09-10",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -16822,7 +16822,7 @@
    "release": "2026-03-31",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "C² Tour Edition",
    "rg": 2.469,
    "diff": 0.034,
@@ -16838,7 +16838,7 @@
    "release": "2026-03-24",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "HK22C² Pearl",
    "rg": 2.524,
    "diff": 0.053,
@@ -16887,7 +16887,7 @@
    "release": "2026-03-31",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "C² Tour Edition",
    "rg": 2.469,
    "diff": 0.034,
@@ -16902,7 +16902,7 @@
    "name": "Looney Tunes (All Colors)",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Hero",
@@ -17022,7 +17022,7 @@
    "name": "Up Beat Pearl SE",
    "release": "2024-08-20",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -17545,7 +17545,7 @@
    "name": "J4U",
    "release": "2024-07-16",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -17738,7 +17738,7 @@
    "name": "(Smile) Lordfield",
    "release": "2024-03-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -17787,7 +17787,7 @@
    "name": "Champions (All Colors)",
    "release": "2024-05-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -17971,7 +17971,7 @@
    "name": "Ascend Black/Green/Teal",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -17980,7 +17980,7 @@
    "name": "Ascend Dark Purple/Purple/Blue",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Vitality Pearl Reactive",
    "rg": 2.59,
@@ -17996,7 +17996,7 @@
    "name": "Ascend Navy/Teal/Yellow",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Vitality Pearl Reactive",
    "rg": 2.59,
@@ -18012,7 +18012,7 @@
    "name": "Ascend Red/Black/Tangerine",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Vitality Pearl Reactive",
    "rg": 2.59,
@@ -18410,7 +18410,7 @@
    "release": "2025-11-18",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Vitality Pearl Reactive",
    "rg": 2.55,
    "diff": 0.03,
@@ -18882,7 +18882,7 @@
    "release": "2025-10-23",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Propulsion™ MXV Hybrid Reactive",
    "rg": 2.47,
    "diff": 0.047,
@@ -18969,7 +18969,7 @@
    "name": "(Max) Thrill Pearl",
    "release": "2024-05-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Turmoil™ XP3 Pearl Reactive",
    "rg": 2.55,
@@ -18994,7 +18994,7 @@
    "name": "(Max) Thrill Solid",
    "release": "2024-05-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -19227,7 +19227,7 @@
    "name": "Propel (All Colors)",
    "release": "2024-04-30",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -19968,7 +19968,7 @@
    "name": "Venom ExJ",
    "release": "2024-04-16",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -20292,7 +20292,7 @@
    "name": "Black Beauty",
    "release": "2023-10-03",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -20357,7 +20357,7 @@
    "name": "Stallion",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -20548,7 +20548,7 @@
    "name": "Force Purple-Black",
    "release": "2024-05-14",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Pyramid Bowling",
@@ -20576,14 +20576,14 @@
    "name": "Fortress Hybrid",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Pyramid Bowling",
    "name": "Fortress Solid",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Pyramid Bowling",
@@ -20597,7 +20597,7 @@
    "name": "Guardian Pink-Black-White",
    "release": "2024-05-14",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Pyramid Bowling",
@@ -20639,7 +20639,7 @@
    "name": "Pathogen Asym",
    "release": "2024-04-23",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Pyramid Bowling",
@@ -20723,7 +20723,7 @@
    "name": "Supermoon Pearl",
    "release": "2024-06-25",
    "src": "USBC",
-   "imgChecked": "2026-10-30"
+   "imgChecked": "2026-11-30"
   },
   {
    "brand": "Pyramid Bowling",
@@ -20809,7 +20809,7 @@
    "name": "Break Away",
    "release": "2024-01-09",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -21872,7 +21872,7 @@
    "name": "RS-67 Evolution HK22",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -21881,7 +21881,7 @@
    "name": "RS-79",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -21954,7 +21954,7 @@
    "name": "Sneak Attack HK22 Hybrid",
    "release": "2024-09-17",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -21963,7 +21963,7 @@
    "name": "Sneak Attack HK22 Pearl",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -22004,7 +22004,7 @@
    "name": "Sneak Attack V.S.A.",
    "release": "2024-09-10",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -22246,7 +22246,7 @@
    "name": "Zig Zag",
    "release": "2023-11-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -22254,7 +22254,7 @@
    "name": "Zig Zag Solid",
    "release": "2024-10-08",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -22410,7 +22410,7 @@
    "name": "Attention Line",
    "release": "2024-07-02",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -22469,7 +22469,7 @@
    "name": "Attention Spot",
    "release": "2024-02-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -22596,7 +22596,7 @@
    "name": "Clone Attack",
    "release": "2023-11-28",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -22877,7 +22877,7 @@
    "name": "Gem Garnet",
    "release": "2024-03-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23051,7 +23051,7 @@
    "name": "Hustle (BGB) Burgundy/Gold/Black",
    "release": "2023-10-31",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -23059,7 +23059,7 @@
    "name": "Hustle (BNB) Blue/Navy/Black",
    "release": "2023-10-31",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -23076,7 +23076,7 @@
    "name": "Hustle (BRY) Burgundy/Red/Yale Blue",
    "release": "2024-01-16",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23391,7 +23391,7 @@
    "name": "Hustle (SPP) Sky-Pink-Purple",
    "release": "2024-01-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23448,7 +23448,7 @@
    "name": "Hustle (WM) White/Magenta",
    "release": "2024-01-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23487,7 +23487,7 @@
    "name": "Hustler Black",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23512,7 +23512,7 @@
    "name": "Hustler Red",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23589,7 +23589,7 @@
    "name": "Hyped Super Pearl",
    "release": "2024-05-21",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -23726,7 +23726,7 @@
    "name": "Idol (M-P-W) Magenta-Purple-White",
    "release": "2023-10-03",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -24069,7 +24069,7 @@
    "name": "Optimum Idol Glow",
    "release": "2024-11-05",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -24222,7 +24222,7 @@
    "name": "RST Crash",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -24377,7 +24377,7 @@
    "name": "RST X-4 S",
    "release": "2024-01-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -24854,7 +24854,7 @@
    "name": "X-Cell Tour",
    "release": "2024-09-03",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -24993,7 +24993,7 @@
    "name": "Skill 3.02",
    "release": "2024-09-03",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25177,7 +25177,7 @@
    "name": "Astro PhysiX II",
    "release": "2024-01-23",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25256,7 +25256,7 @@
    "name": "Bill Chrisman",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03",
    "kernNein": true,
    "layouts": []
@@ -25291,7 +25291,7 @@
    "name": "Bite Panic X",
    "release": "2024-02-13",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25366,7 +25366,7 @@
    "name": "Clear Storm Black-Gold Belmo",
    "release": "2024-09-17",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25375,7 +25375,7 @@
    "name": "Clear Storm Crystal KR",
    "release": "2024-08-13",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25569,7 +25569,7 @@
    "name": "Code Supreme",
    "release": "2023-10-31",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -25743,7 +25743,7 @@
    "name": "DNA Coil II",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25752,7 +25752,7 @@
    "name": "DNA Strand",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -25785,7 +25785,7 @@
    "name": "Domination FP",
    "release": "2024-06-04",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26094,7 +26094,7 @@
    "name": "Gate Way",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26103,7 +26103,7 @@
    "name": "Genius Solution",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26129,7 +26129,7 @@
    "name": "Ghost Lock Deftero",
    "release": "2024-08-20",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26368,7 +26368,7 @@
    "name": "Hy-Road Pink Pearl",
    "release": "2023-11-28",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -26376,7 +26376,7 @@
    "name": "Hy-Road Punch",
    "release": "2024-03-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26499,7 +26499,7 @@
    "name": "Ice Storm - Ocean Blue/White",
    "release": "2023-11-21",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -26507,7 +26507,7 @@
    "name": "Iconic Code",
    "release": "2024-07-02",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26725,7 +26725,7 @@
    "name": "!Q Super G",
    "release": "2024-05-21",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26742,7 +26742,7 @@
    "name": "!Q Tour 78/U",
    "release": "2023-10-17",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -26887,7 +26887,7 @@
    "name": "!Q Tour Teal",
    "release": "2023-10-03",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -26903,7 +26903,7 @@
    "name": "!Q Tour Winner",
    "release": "2024-03-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26912,7 +26912,7 @@
    "name": "JOPO Grips Clear Poly (All Colors)",
    "release": "2024-07-23",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -26976,7 +26976,7 @@
    "name": "Lightning Storm Clear",
    "release": "2023-09-26",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -26984,7 +26984,7 @@
    "name": "Lock It",
    "release": "2024-01-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27076,7 +27076,7 @@
    "name": "Marvel Impact +",
    "release": "2023-12-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -27213,7 +27213,7 @@
    "name": "Marvel Pearl A.I.",
    "release": "2024-10-01",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27231,7 +27231,7 @@
    "name": "Marvel Smash",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27421,7 +27421,7 @@
    "name": "Motor",
    "release": "2024-09-03",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27778,7 +27778,7 @@
    "name": "Phaze A.I.",
    "release": "2024-09-03",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27844,7 +27844,7 @@
    "name": "Phaze Shift",
    "release": "2024-01-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27853,7 +27853,7 @@
    "name": "Phaze Shift (P-B-W)",
    "release": "2024-02-27",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -27961,7 +27961,7 @@
    "name": "PhysiX Inspire",
    "release": "2024-03-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -28002,7 +28002,7 @@
    "name": "PhysiX Power Elite IV",
    "release": "2024-10-29",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -28044,7 +28044,7 @@
    "name": "PhysiX Solid",
    "release": "2024-10-01",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -28349,7 +28349,7 @@
    "name": "Shadow Lock Red",
    "release": "2024-02-27",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -28486,7 +28486,7 @@
    "name": "Star Gate",
    "release": "2024-10-01",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -28620,7 +28620,7 @@
    "name": "Summit Pearl",
    "release": "2023-10-31",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -28929,7 +28929,7 @@
    "name": "The Road S",
    "release": "2024-09-03",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -29294,7 +29294,7 @@
    "name": "Tropical Surge Midnight",
    "release": "2024-04-23",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -29614,7 +29614,7 @@
    "name": "Virtual Gravity Pro X3",
    "release": "2024-06-25",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -29655,7 +29655,7 @@
    "name": "Wild Absolute",
    "release": "2024-04-23",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -29895,7 +29895,7 @@
    "name": "Ace",
    "release": "2024-03-19",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -29939,7 +29939,7 @@
    "name": "Archive Solid",
    "release": "2023-10-24",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -29947,7 +29947,7 @@
    "name": "Archive Unlimited",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -29991,7 +29991,7 @@
    "name": "Big Bro Assemble",
    "release": "2024-06-11",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30072,7 +30072,7 @@
    "name": "(Black) Dragon",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30099,7 +30099,7 @@
    "name": "Blizzard Glacier",
    "release": "2024-05-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30133,7 +30133,7 @@
    "name": "Buzzer Beater Red",
    "release": "2024-02-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30159,7 +30159,7 @@
    "name": "Craze Pearl",
    "release": "2024-09-17",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30168,7 +30168,7 @@
    "name": "Craze Solid",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30246,7 +30246,7 @@
    "name": "Dynamite War",
    "release": "2024-09-03",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30305,7 +30305,7 @@
    "name": "Fusion",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30364,7 +30364,7 @@
    "name": "Goat",
    "release": "2024-05-14",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30472,7 +30472,7 @@
    "name": "Hype",
    "release": "2024-07-16",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30522,7 +30522,7 @@
    "name": "Incredible! Sweet!",
    "release": "2024-08-20",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30605,7 +30605,7 @@
    "name": "Judge",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30729,7 +30729,7 @@
    "name": "Sparkling Hybrid",
    "release": "2023-10-24",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -30737,7 +30737,7 @@
    "name": "Sparkling Pearl",
    "release": "2023-10-24",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -30745,7 +30745,7 @@
    "name": "Sparkling Solid",
    "release": "2023-10-24",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03"
   },
   {
@@ -30819,7 +30819,7 @@
    "name": "Unreal",
    "release": "2024-09-24",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30936,7 +30936,7 @@
    "name": "Archetype Hybrid",
    "release": "2024-02-05",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "QR-11 Hybrid",
    "rg": 2.518,
@@ -30960,7 +30960,7 @@
    "name": "Archetype Rose/Sea",
    "release": "2024-10-08",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -30969,7 +30969,7 @@
    "name": "Criterion",
    "release": "2024-10-08",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "QR-12 Solid (HK22C)",
    "rg": 2.5,
@@ -31003,7 +31003,7 @@
    "release": "2025-10-14",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Super Response Pearl (HK22C)",
    "rg": 2.496,
    "diff": 0.047,
@@ -31074,7 +31074,7 @@
    "name": "Cypher",
    "release": "2024-04-02",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "MR-8 Solid (HK22)",
    "rg": 2.54,
@@ -31355,7 +31355,7 @@
    "release": "2026-04-07",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Prime Response Pearl (HK22)",
    "kernNein": true,
    "layouts": []
@@ -31730,7 +31730,7 @@
    "name": "Paragon (Battle)",
    "release": "2024-08-27",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "QR-11 Solid",
    "rg": 2.486,
@@ -31757,7 +31757,7 @@
    "release": "2026-01-27",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "QR-11 Solid",
    "rg": 2.486,
    "diff": 0.056,
@@ -31773,7 +31773,7 @@
    "release": "2026-06-02",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Prime Response Solid (HK22C ² )",
    "rg": 2.486,
    "diff": 0.056,
@@ -31887,7 +31887,7 @@
    "name": "Paragon (Weapon)",
    "release": "2023-10-10",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03",
    "coverstock": "QR-11 Solid",
    "rg": 2.486,
@@ -32087,7 +32087,7 @@
    "name": "Stealth Hybrid",
    "release": "2024-06-25",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Prime Response Hybrid",
    "rg": 2.482,
@@ -32119,7 +32119,7 @@
    "release": "2026-02-10",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "Super Response Hybrid (HK22C)",
    "rg": 2.482,
    "diff": 0.056,
@@ -32156,7 +32156,7 @@
    "name": "Stealth Scarlet",
    "release": "2024-06-18",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -32200,7 +32200,7 @@
    "release": "2026-02-10",
    "src": "USBC",
    "imgChecked": "2026-11-28",
-   "checked": "2026-10-31",
+   "checked": "2026-11-30",
    "coverstock": "QR-12 Solid (HK22C)",
    "rg": 2.48,
    "diff": 0.053,
@@ -32288,7 +32288,7 @@
    "name": "Theorem",
    "release": "2023-11-07",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-03",
    "coverstock": "Prime Response Hybrid (HK22)",
    "layouts": [],
@@ -32341,7 +32341,7 @@
    "name": "Theorem Black/Smoke",
    "release": "2024-04-23",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -32367,7 +32367,7 @@
    "name": "Theorem Pearl",
    "release": "2024-11-05",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "Prime Response Pearl ( HK22)",
    "kernNein": true,
@@ -32378,7 +32378,7 @@
    "name": "Theorem Purple-Black",
    "release": "2024-08-06",
    "src": "USBC",
-   "imgChecked": "2026-10-29",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-18",
    "noPage": 2
   },
@@ -32445,7 +32445,7 @@
    "name": "Tundra Blue Fire",
    "release": "2024-05-28",
    "src": "USBC",
-   "imgChecked": "2026-10-30",
+   "imgChecked": "2026-11-30",
    "checked": "2026-11-02",
    "coverstock": "DR-6 Pearl ( HK22)",
    "rg": 2.561,
