@@ -15,7 +15,7 @@ function grundKandidaten(name){
   const t=slug(name.replace(/\([^)]*\)/g,' ').replace(/\b\d+\s*lbs?\.?/gi,' ')).split('-').filter(Boolean),out=[];
   let c=t.slice();while(c.length>1&&FARBE.has(c[c.length-1]))c.pop();
   if(c.length&&c.length<t.length)out.push(c.join('-'));
-  for(let n=Math.min(c.length,t.length-1);n>=2;n--){const x=c.slice(0,n).join('-');if(!out.includes(x))out.push(x)}
+  // nur Farb-/Hüllenendungen entfernen, nie Namensteile ("Black Widow Toxin" ist nicht "Black Widow", "The One Overload" nicht "The One")
   const voll=kandidaten(name);return out.filter(x=>x.length>=3&&!voll.includes(x))}
 function pickGrund(locs,brand,name){
   const bs=slug(brand);
