@@ -1,6 +1,6 @@
 // Diagnose: Warum findet gemini-enrich.js für neue Hauptmarken-Bälle keine Produktseite? Ändert nichts, braucht keinen Gemini-Schlüssel.
 // Aufruf: node scripts/diagnose-sitemaps.js   (im Workflow über die Eingabe "diagnose")
-const fs=require('fs');const {pick,kandidaten,slug}=require('./sitemap-match.js');
+const fs=require('fs');const {pick,pickGrund,kandidaten,slug}=require('./sitemap-match.js');
 const H=JSON.parse(fs.readFileSync(require('path').join(__dirname,'hersteller.json'),'utf8'));
 const UA={'user-agent':'Mozilla/5.0 (compatible; proshop-ballenrich)'};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -19,9 +19,10 @@ async function sitemap(u,d=0){const r=await get(u);console.log(' '.repeat(d*2)+'
   const j=JSON.parse(fs.readFileSync('balls.json','utf8')).balls;
   const neu=j.filter(b=>!b.rg&&!b.kernNein&&(b.release||'')>='2026-06'&&all[b.brand.toLowerCase()]);
   console.log('Kandidaten:',neu.length);
-  for(const b of neu.slice(0,25)){const locs=all[b.brand.toLowerCase()]||[];const ks=kandidaten(b.name);const p=pick(locs,b.brand,b.name);
+  let treffer=0;for(const b of neu.slice(0,40)){const locs=all[b.brand.toLowerCase()]||[];const ks=kandidaten(b.name);const g=pickGrund(locs,b.brand,b.name);const p=pick(locs,b.brand,b.name)||(g&&g.url+' (Grundmodell '+g.basis+')');
     const tok=ks[ks.length-1].split('-')[0];const nah=locs.filter(u=>u.toLowerCase().includes(tok)).slice(0,3);
-    console.log(' -',b.brand,b.name,'· Kandidaten',JSON.stringify(ks),'→',p||'KEIN TREFFER',p?'':'· URLs mit "'+tok+'": '+(nah.join(' , ')||'keine'))}
+    if(p)treffer++;console.log(' -',b.brand,b.name,'· Kandidaten',JSON.stringify(ks),'→',p||'KEIN TREFFER',p?'':'· URLs mit "'+tok+'": '+(nah.join(' , ')||'keine'))}
+  console.log('Treffer:',treffer,'von',Math.min(neu.length,40));
   console.log('\n== 4. bowling.com: Produktseite eines neuen Balls ==');
   for(const b of neu.slice(0,6)){const u='https://www.bowling.com/products/'+slug(b.brand+' '+b.name)+'.htm';const r=await get(u);console.log(' ',u,'→',r.status);await sleep(400)}
 })();
