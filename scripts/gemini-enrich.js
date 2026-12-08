@@ -8,7 +8,8 @@ const KEY=process.env.GEMINI_API_KEY,MODELS=(process.env.GEMINI_MODELS||process.
 if(!KEY){console.log('GEMINI_API_KEY fehlt – übersprungen.');process.exit(0)}
 const BASE=process.env.PRODUCT_BASE||'https://www.bowling.com',UA={'user-agent':'Mozilla/5.0 (compatible; proshop-ballenrich)'};
 let HERST={ueberspringen:[],vorlagen:{}};try{HERST=JSON.parse(fs.readFileSync(require('path').join(__dirname,'hersteller.json'),'utf8'))}catch{}
-const {pick}=require('./sitemap-match.js');
+const {pick,pickGrund}=require('./sitemap-match.js');
+const GRUND=new Map(); // Ball → Name des Grundmodells, wenn nur dessen Seite gefunden wurde (wird nicht gespeichert)
 const TODAY=new Date().toISOString().slice(0,10),RECHECK=30*864e5,DAY=864e5;
 const HAUPT=['storm','roto grip','hammer','900 global','motiv','brunswick','ebonite','columbia 300','track','track inc.','radical','dv8','lane #1','lane 1'];
 const haupt=b=>HAUPT.includes((b.brand||'').toLowerCase());
@@ -27,7 +28,8 @@ async function sitemapLocs(url,depth=0){
 async function herstellerUrl(b){
   const maps=(HERST.sitemaps||{})[b.brand.toLowerCase()]||[];let locs=[];
   for(const m of maps)locs.push(...await sitemapLocs(m));
-  return locs.length?pick(locs,b.brand,b.name):null}
+  if(!locs.length)return null;const u=pick(locs,b.brand,b.name);if(u)return u;
+  const g=pickGrund(locs,b.brand,b.name);if(g){GRUND.set(b,g.basis);console.log(' ~ Farbvariante, nehme Grundmodell:',b.name,'→',g.url);return g.url}return null}
 const norm=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,' ');
 const erstesWort=n=>{const t=norm(n.replace(/\([^)]*\)/g,' ')).trim().split(' ').filter(x=>x.length>=3&&x!=='the');return t[0]||norm(n).trim()}; // 'Rocket AI' → 'rocket', Seite darf 'A.I.' schreiben
 async function page(b){
@@ -93,7 +95,7 @@ ${p.text}`;
           if(a.rg!=null&&rg>=2.35&&rg<=2.85&&a.diff!=null&&df>=0&&df<=0.08&&(mb===null||(mb>=0&&mb<=0.04))){
             b.rg=+rg.toFixed(3);b.diff=+df.toFixed(3);if(mb!==null)b.mb=+mb.toFixed(3);
             if(typeof a.kern==='string'&&a.kern.length<50)b.kern=a.kern.trim();if(typeof a.finish==='string'&&a.finish.length<50)b.finish=a.finish.trim();if(a.sym==='symmetrisch'||a.sym==='asymmetrisch')b.sym=a.sym;
-            b.kernSrc=(()=>{try{return new URL(p.url).hostname.replace(/^www\./,'')}catch{return 'Produktseite'}})()+' · KI';c=true}
+            b.kernSrc=(()=>{try{return new URL(p.url).hostname.replace(/^www\./,'')}catch{return 'Produktseite'}})()+(GRUND.has(b)&&p.url!==b.url?' · Grundmodell '+GRUND.get(b):'')+' · KI';c=true}
           else b.kernNein=true}
         if(!b.layouts){const ls=(Array.isArray(a.layouts)?a.layouts:[]).filter(l=>l&&numOk(l.pin)&&numOk(l.psa)&&numOk(l.buf)&&toNum(l.pin)>=1&&toNum(l.pin)<=6&&toNum(l.psa)<=6&&toNum(l.buf)<=toNum(l.pin)).slice(0,6)
           .map(l=>({pin:l.pin.trim(),psa:l.psa.trim(),buf:l.buf.trim(),src:String(l.src||'Hersteller').slice(0,30)+' · KI'}));
