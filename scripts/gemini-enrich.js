@@ -18,11 +18,11 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const slug=s=>s.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const numOk=s=>typeof s==='string'&&/^\d{1,2}(\.\d+)?( \d\/\d{1,2})?$|^\d\/\d{1,2}$/.test(s.trim());
 const toNum=s=>{const p=s.trim().split(' ');return p.reduce((a,x)=>a+(x.includes('/')?x.split('/')[0]/x.split('/')[1]:+x),0)};
-async function imgOk(u){try{const r=await fetch(u,{headers:UA});return r.ok&&/^image\//.test(r.headers.get('content-type')||'')}catch{return false}}
+async function imgOk(u){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(20000)});return r.ok&&/^image\//.test(r.headers.get('content-type')||'')}catch{return false}}
 const _sm={};
 async function sitemapLocs(url,depth=0){
   if(_sm[url])return _sm[url];let out=[];
-  try{const r=await fetch(url,{headers:UA,redirect:'follow'});if(r.ok){const t=await r.text();const l=[...t.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m=>m[1]);
+  try{const r=await fetch(url,{headers:UA,redirect:'follow',signal:AbortSignal.timeout(20000)});if(r.ok){const t=await r.text();const l=[...t.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m=>m[1]);
     if(depth<1&&l.some(x=>/\.xml/.test(x))){for(const c of l.filter(x=>/\.xml/.test(x)).slice(0,20))out.push(...await sitemapLocs(c,depth+1))}else out=l}}catch{}
   return _sm[url]=out}
 async function herstellerUrl(b){
@@ -35,7 +35,7 @@ const erstesWort=n=>{const t=norm(n.replace(/\([^)]*\)/g,' ')).trim().split(' ')
 async function page(b){
   const urls=[b.url,`${BASE}/products/${slug(b.brand+' '+b.name)}.htm`,`${BASE}/products/${slug(b.name)}.htm`].filter(u=>/^https:\/\//.test(u||''));
   const hu=await herstellerUrl(b);if(hu)urls.push(hu);
-  for(const u of urls){try{const r=await fetch(u,{headers:UA,redirect:'follow'});await sleep(400);if(!r.ok)continue;const h=await r.text();
+  for(const u of urls){try{const r=await fetch(u,{headers:UA,redirect:'follow',signal:AbortSignal.timeout(20000)});await sleep(400);if(!r.ok)continue;const h=await r.text();
     const og=(h.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i)||[])[1];
     const text=h.replace(/<(script|style)[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim().slice(0,12000);
     if(u===hu&&u!==b.url&&!norm(text).includes(erstesWort(b.name))){console.log(' ~ Herstellerseite passt nicht zum Namen, übersprungen:',u);continue}
@@ -46,7 +46,7 @@ async function modelList(){
   if(_models)return _models;
   const base=process.env.GEMINI_BASE||'https://generativelanguage.googleapis.com';let found=[];
   if(!process.env.GEMINI_MODELS&&!process.env.GEMINI_MODEL){
-    try{const r=await fetch(`${base}/v1beta/models?pageSize=200`,{headers:{'x-goog-api-key':KEY}});
+    try{const r=await fetch(`${base}/v1beta/models?pageSize=200`,{headers:{'x-goog-api-key':KEY},signal:AbortSignal.timeout(20000)});
       if(r.ok){const j=await r.json();found=(j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes('generateContent')&&/flash/.test(m.name)&&!/image|tts|live|audio|embed|thinking|preview|exp/.test(m.name)).map(m=>m.name.replace(/^models\//,''))
         .sort((a,b)=>(/lite/.test(b)-/lite/.test(a))||b.localeCompare(a))}}catch{}
   }
@@ -60,7 +60,7 @@ SEITENTEXT:
 ${p.text}`;
   for(const MODEL of await modelList()){
    for(let t=0;t<2;t++){
-    let r;try{r=await fetch(`${process.env.GEMINI_BASE||'https://generativelanguage.googleapis.com'}/v1beta/models/${MODEL}:generateContent`,{method:'POST',headers:{'content-type':'application/json','x-goog-api-key':KEY},
+    let r;try{r=await fetch(`${process.env.GEMINI_BASE||'https://generativelanguage.googleapis.com'}/v1beta/models/${MODEL}:generateContent`,{method:'POST',signal:AbortSignal.timeout(120000),headers:{'content-type':'application/json','x-goog-api-key':KEY},
       body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json'}})})}catch{r={status:503}}
     if(r.status===502||r.status===503){console.log(' (Modell '+MODEL+' überlastet, Versuch '+(t+1)+')');await sleep(6000*(t+1));continue}
     if(r.status===404){console.log(' (Modell '+MODEL+' nicht verfügbar)');break}
