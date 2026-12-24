@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "Quelle: Veröffentlichte Hersteller-Neuheiten 2026. Coverstock steht nur, wenn angegeben. Eigene Bälle kannst du in der App frei eintippen.",
  "balls": [
   {
@@ -1644,8 +1644,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1724,8 +1724,8 @@
    "release": "2022-11-15",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1733,8 +1733,8 @@
    "release": "2022-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1778,8 +1778,8 @@
    "release": "2022-09-06",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1814,8 +1814,8 @@
    "release": "2023-05-16",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1841,8 +1841,8 @@
    "release": "2023-10-24",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1886,8 +1886,8 @@
    "release": "2022-11-15",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1906,8 +1906,8 @@
    "release": "2022-08-09",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1924,8 +1924,8 @@
    "release": "2023-07-25",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -1933,8 +1933,8 @@
    "release": "2023-12-12",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2062,8 +2062,17 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMGET/BBMGET.png",
+   "coverstock": "S84 Response Pearl Reactive Cover",
+   "rg": 2.49,
+   "diff": 0.05,
+   "mb": 0.014,
+   "kern": "Epoch Asymmetric Core",
+   "finish": "Reacta Gloss",
+   "sym": "asymmetrisch",
+   "kernSrc": "stormbowling.com · Grundmodell eternity · KI",
+   "layouts": []
   },
   {
    "brand": "900 Global",
@@ -2071,8 +2080,8 @@
    "release": "2023-04-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2188,8 +2197,8 @@
    "release": "2022-04-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2197,8 +2206,8 @@
    "release": "2022-07-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2475,8 +2484,8 @@
    "release": "2023-09-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2484,8 +2493,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2538,8 +2547,8 @@
    "release": "2023-06-20",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2583,8 +2592,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2673,8 +2682,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -2952,8 +2961,8 @@
    "release": "2022-05-10",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3125,8 +3134,8 @@
    "release": "2022-06-21",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3134,8 +3143,8 @@
    "release": "2022-07-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3152,8 +3161,8 @@
    "release": "2023-12-05",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3170,8 +3179,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3179,8 +3188,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3325,8 +3334,8 @@
    "release": "2023-07-25",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3432,8 +3441,8 @@
    "release": "2022-06-07",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3531,8 +3540,8 @@
    "release": "2022-07-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3540,8 +3549,8 @@
    "release": "2022-05-10",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3549,8 +3558,8 @@
    "release": "2023-07-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3638,8 +3647,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3665,8 +3674,8 @@
    "release": "2023-12-05",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3692,8 +3701,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3701,8 +3710,8 @@
    "release": "2022-07-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3710,8 +3719,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3728,8 +3737,8 @@
    "release": "2023-11-28",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -3737,8 +3746,8 @@
    "release": "2023-07-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "900 Global",
@@ -5092,8 +5101,8 @@
    "release": "2023-01-10",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "BIG Bowling",
@@ -5200,8 +5209,8 @@
    "release": "2022-04-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Bowlero",
@@ -5209,8 +5218,8 @@
    "release": "2022-04-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Bowlero",
@@ -5218,8 +5227,8 @@
    "release": "2022-04-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Bowling Mania",
@@ -5640,8 +5649,8 @@
    "release": "2023-09-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -5664,8 +5673,8 @@
    "release": "2023-09-19",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -5952,8 +5961,8 @@
    "release": "2022-07-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -6212,8 +6221,8 @@
    "release": "2023-08-08",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -6257,8 +6266,8 @@
    "release": "2023-03-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -6404,8 +6413,8 @@
    "release": "2023-09-19",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -6639,8 +6648,8 @@
    "release": "2023-03-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -6764,8 +6773,8 @@
    "release": "2023-02-21",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -6773,8 +6782,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -7139,8 +7148,8 @@
    "release": "2022-07-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -7842,8 +7851,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -7948,8 +7957,8 @@
    "release": "2022-08-23",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Brunswick",
@@ -7975,8 +7984,8 @@
    "release": "2023-05-16",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Columbia 300",
@@ -7984,8 +7993,8 @@
    "release": "2023-06-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Columbia 300",
@@ -8268,8 +8277,8 @@
    "release": "2022-12-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Columbia 300",
@@ -8277,8 +8286,8 @@
    "release": "2023-08-22",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Columbia 300",
@@ -8426,8 +8435,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Columbia 300",
@@ -9279,8 +9288,8 @@
    "release": "2022-06-28",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Columbia 300",
@@ -9674,8 +9683,8 @@
    "release": "2023-04-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Comet&Co.",
@@ -9692,8 +9701,8 @@
    "release": "2023-12-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DC",
@@ -9701,8 +9710,8 @@
    "release": "2023-12-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DC",
@@ -9710,8 +9719,8 @@
    "release": "2023-12-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DC",
@@ -9719,8 +9728,8 @@
    "release": "2023-12-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DC",
@@ -9728,8 +9737,8 @@
    "release": "2023-12-19",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Dexter",
@@ -10218,8 +10227,8 @@
    "release": "2022-06-21",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DV8",
@@ -10227,8 +10236,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DV8",
@@ -10858,8 +10867,8 @@
    "release": "2022-09-20",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "DV8",
@@ -11244,8 +11253,8 @@
    "release": "2022-09-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -11813,8 +11822,8 @@
    "release": "2023-02-21",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12175,8 +12184,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12184,8 +12193,8 @@
    "release": "2023-10-10",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12497,8 +12506,8 @@
    "release": "2022-07-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12587,8 +12596,8 @@
    "release": "2023-05-16",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12605,8 +12614,8 @@
    "release": "2022-04-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12756,8 +12765,8 @@
    "release": "2023-04-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -12765,8 +12774,8 @@
    "release": "2022-06-14",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -13170,8 +13179,8 @@
    "release": "2023-07-25",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -13265,8 +13274,8 @@
    "release": "2022-05-31",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -13732,8 +13741,8 @@
    "release": "2022-09-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -13741,8 +13750,8 @@
    "release": "2022-04-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Ebonite",
@@ -13840,8 +13849,8 @@
    "release": "2022-10-25",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Elite (Bowlers Paradise)",
@@ -13858,8 +13867,8 @@
    "release": "2022-08-16",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Elite (Bowlers Paradise)",
@@ -13876,8 +13885,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Elite (Bowlers Paradise)",
@@ -13894,8 +13903,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Elite (Bowlers Paradise)",
@@ -14126,8 +14135,8 @@
    "release": "2022-10-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -14135,8 +14144,8 @@
    "release": "2023-05-16",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -14290,8 +14299,8 @@
    "release": "2023-12-12",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -14367,8 +14376,8 @@
    "release": "2023-07-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -14615,8 +14624,8 @@
    "release": "2023-04-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -14624,8 +14633,8 @@
    "release": "2022-09-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15010,8 +15019,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15035,8 +15044,8 @@
    "release": "2023-03-07",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15069,8 +15078,8 @@
    "release": "2023-03-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15129,8 +15138,8 @@
    "release": "2022-05-31",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15291,8 +15300,8 @@
    "release": "2023-03-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15533,8 +15542,16 @@
    "release": "2023-05-23",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "Envy Solid",
+   "rg": 2.505,
+   "diff": 0.055,
+   "mb": 0.021,
+   "kern": "Launcher",
+   "finish": "500, 1500 Siaair Micro Pad",
+   "sym": "asymmetrisch",
+   "kernSrc": "hammerbowling.com · Grundmodell envy · KI",
+   "layouts": []
   },
   {
    "brand": "Hammer",
@@ -15984,8 +16001,8 @@
    "release": "2022-08-23",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -15993,8 +16010,8 @@
    "release": "2022-12-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -16002,8 +16019,8 @@
    "release": "2022-08-23",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -16081,8 +16098,8 @@
    "release": "2023-06-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -16363,8 +16380,8 @@
    "release": "2022-12-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -16372,8 +16389,8 @@
    "release": "2022-10-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -16467,8 +16484,8 @@
    "release": "2023-04-25",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -17230,8 +17247,8 @@
    "release": "2022-05-31",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -17239,8 +17256,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -17337,8 +17354,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Hammer",
@@ -17803,8 +17820,8 @@
    "release": "2022-12-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "High-Sports",
@@ -18491,8 +18508,8 @@
    "release": "2023-04-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Lord Field",
@@ -19465,8 +19482,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Motiv",
@@ -20612,8 +20629,8 @@
    "release": "2023-06-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Motiv",
@@ -20682,8 +20699,8 @@
    "release": "2023-07-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Motiv",
@@ -20968,8 +20985,8 @@
    "release": "2023-05-23",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Moxy",
@@ -21178,8 +21195,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Phiten",
@@ -21187,8 +21204,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Phiten",
@@ -21196,8 +21213,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Pro Bowl",
@@ -21205,8 +21222,8 @@
    "release": "2023-10-03",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Pro Bowl",
@@ -21241,8 +21258,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Pro Bowl",
@@ -21277,8 +21294,8 @@
    "release": "2023-12-05",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Pro Bowl",
@@ -22530,8 +22547,8 @@
    "release": "2023-02-21",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Radical",
@@ -22809,8 +22826,8 @@
    "release": "2022-10-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Radical",
@@ -22894,8 +22911,8 @@
    "release": "2022-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Radical",
@@ -23196,8 +23213,8 @@
    "release": "2023-11-07",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Radical",
@@ -23379,8 +23396,8 @@
    "release": "2023-01-03",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -23397,8 +23414,8 @@
    "release": "2022-10-04",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -23415,8 +23432,8 @@
    "release": "2023-05-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -23483,8 +23500,8 @@
    "release": "2023-08-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -23567,8 +23584,8 @@
    "release": "2023-11-28",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -23851,8 +23868,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -23869,8 +23886,17 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGM/bbmrgm.gif",
+   "coverstock": "MicroTrax Solid Reactive",
+   "rg": 2.47,
+   "diff": 0.051,
+   "mb": 0.016,
+   "kern": "Defiant LRG",
+   "finish": "2000 Grit",
+   "sym": "asymmetrisch",
+   "kernSrc": "stormbowling.com · Grundmodell gem · KI",
+   "layouts": []
   },
   {
    "brand": "Roto Grip",
@@ -23878,8 +23904,17 @@
    "release": "2023-01-31",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGM/bbmrgm.gif",
+   "coverstock": "MicroTrax Solid Reactive",
+   "rg": 2.47,
+   "diff": 0.051,
+   "mb": 0.016,
+   "kern": "Defiant LRG Core",
+   "finish": "2000 Grit",
+   "sym": "asymmetrisch",
+   "kernSrc": "stormbowling.com · Grundmodell gem · KI",
+   "layouts": []
   },
   {
    "brand": "Roto Grip",
@@ -24043,8 +24078,8 @@
    "release": "2023-10-31",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24052,8 +24087,8 @@
    "release": "2023-10-31",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24097,8 +24132,8 @@
    "release": "2023-01-31",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24130,8 +24165,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24157,8 +24192,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24235,8 +24270,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24331,8 +24366,8 @@
    "release": "2023-05-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24364,8 +24399,8 @@
    "release": "2022-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24516,8 +24551,8 @@
    "release": "2023-09-19",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24525,8 +24560,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24646,8 +24681,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24704,8 +24739,8 @@
    "release": "2022-10-04",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24747,8 +24782,8 @@
    "release": "2023-03-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -24756,8 +24791,8 @@
    "release": "2023-10-03",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25193,8 +25228,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25409,8 +25444,8 @@
    "release": "2023-02-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25418,8 +25453,8 @@
    "release": "2022-11-29",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25427,8 +25462,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25445,8 +25480,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25472,8 +25507,8 @@
    "release": "2023-05-30",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25481,8 +25516,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25549,8 +25584,8 @@
    "release": "2022-12-20",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25573,8 +25608,8 @@
    "release": "2022-04-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Roto Grip",
@@ -25960,8 +25995,8 @@
    "release": "2022-11-22",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Round1",
@@ -25969,8 +26004,8 @@
    "release": "2022-11-22",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Round1",
@@ -25987,8 +26022,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Round1",
@@ -25996,8 +26031,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Round1",
@@ -26005,8 +26040,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Round1",
@@ -26023,8 +26058,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Sagamihara",
@@ -26191,8 +26226,17 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVBS/BBMVBS.png",
+   "coverstock": "R2S ™ DEEP Hybrid",
+   "rg": 2.48,
+   "diff": 0.05,
+   "mb": 0.021,
+   "kern": "Sentinel™ Asymmetrical Core",
+   "finish": "Reacta Gloss™",
+   "sym": "asymmetrisch",
+   "kernSrc": "stormbowling.com · Grundmodell absolute · KI",
+   "layouts": []
   },
   {
    "brand": "Storm",
@@ -26314,8 +26358,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26332,8 +26376,8 @@
    "release": "2022-10-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26369,8 +26413,8 @@
    "release": "2023-02-21",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26378,8 +26422,8 @@
    "release": "2022-09-06",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26561,8 +26605,8 @@
    "release": "2023-05-30",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26642,8 +26686,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26696,8 +26740,8 @@
    "release": "2023-10-31",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26849,8 +26893,8 @@
    "release": "2023-04-04",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26924,8 +26968,8 @@
    "release": "2023-05-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26975,8 +27019,8 @@
    "release": "2023-04-25",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -26984,8 +27028,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27204,8 +27248,8 @@
    "release": "2023-02-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27213,8 +27257,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27222,8 +27266,8 @@
    "release": "2022-09-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27276,8 +27320,8 @@
    "release": "2022-03-29",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27465,8 +27509,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27544,8 +27588,16 @@
    "release": "2023-11-28",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMTTY/BBMTTY.png",
+   "coverstock": "R2S Hybrid Reactive",
+   "rg": 2.52,
+   "diff": 0.058,
+   "kern": "Inverted Fe2",
+   "finish": "Power Edge",
+   "sym": "symmetrisch",
+   "kernSrc": "stormbowling.com · Grundmodell hy-road · KI",
+   "layouts": []
   },
   {
    "brand": "Storm",
@@ -27683,8 +27735,8 @@
    "release": "2023-11-21",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27761,8 +27813,8 @@
    "release": "2023-08-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27770,8 +27822,8 @@
    "release": "2022-09-06",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27932,8 +27984,8 @@
    "release": "2023-10-17",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -27977,8 +28029,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28004,8 +28056,8 @@
    "release": "2023-01-03",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28040,8 +28092,16 @@
    "release": "2023-05-30",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVLL/BBMVLL.png",
+   "coverstock": "Controll 78 Urethane",
+   "rg": 2.65,
+   "diff": 0.035,
+   "kern": "C3 Core",
+   "finish": "500 Grit",
+   "sym": "symmetrisch",
+   "kernSrc": "stormbowling.com · KI",
+   "layouts": []
   },
   {
    "brand": "Storm",
@@ -28094,8 +28154,16 @@
    "release": "2023-10-03",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "img": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVLL/BBMVLL.png",
+   "coverstock": "Controll 78 Urethane",
+   "rg": 2.65,
+   "diff": 0.035,
+   "kern": "C3",
+   "finish": "500 Grit",
+   "sym": "symmetrisch",
+   "kernSrc": "stormbowling.com · KI",
+   "layouts": []
   },
   {
    "brand": "Storm",
@@ -28185,8 +28253,8 @@
    "release": "2023-09-26",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28248,8 +28316,8 @@
    "release": "2023-03-28",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28266,8 +28334,8 @@
    "release": "2023-09-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28293,8 +28361,8 @@
    "release": "2023-12-05",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28374,8 +28442,8 @@
    "release": "2023-02-07",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28383,8 +28451,8 @@
    "release": "2022-04-05",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28410,8 +28478,8 @@
    "release": "2023-05-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28482,8 +28550,8 @@
    "release": "2023-01-17",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28491,8 +28559,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28766,8 +28834,8 @@
    "release": "2022-11-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -28928,8 +28996,8 @@
    "release": "2023-01-31",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29055,8 +29123,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29100,8 +29168,8 @@
    "release": "2023-05-30",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29256,8 +29324,8 @@
    "release": "2022-09-20",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29292,8 +29360,8 @@
    "release": "2022-09-20",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29328,8 +29396,8 @@
    "release": "2023-08-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29434,8 +29502,8 @@
    "release": "2023-01-17",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29461,8 +29529,8 @@
    "release": "2022-10-04",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29545,8 +29613,8 @@
    "release": "2023-05-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29570,8 +29638,8 @@
    "release": "2023-05-02",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29704,8 +29772,8 @@
    "release": "2023-06-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29722,8 +29790,8 @@
    "release": "2023-09-05",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29755,8 +29823,8 @@
    "release": "2022-05-31",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29809,8 +29877,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -29932,8 +30000,8 @@
    "release": "2023-10-31",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -30102,8 +30170,8 @@
    "release": "2022-03-29",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -30210,8 +30278,8 @@
    "release": "2023-01-03",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -30966,8 +31034,8 @@
    "release": "2022-11-15",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -30975,8 +31043,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Storm",
@@ -31083,8 +31151,8 @@
    "release": "2022-09-06",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Sunbridge Co., Ltd.",
@@ -31101,8 +31169,8 @@
    "release": "2022-04-19",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Sunbridge Co., Ltd.",
@@ -31317,8 +31385,8 @@
    "release": "2023-07-11",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31335,8 +31403,8 @@
    "release": "2023-10-24",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31398,8 +31466,8 @@
    "release": "2022-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31416,8 +31484,8 @@
    "release": "2022-12-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31470,8 +31538,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31515,8 +31583,8 @@
    "release": "2023-03-07",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31524,8 +31592,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31551,8 +31619,8 @@
    "release": "2022-12-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31641,8 +31709,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31650,8 +31718,8 @@
    "release": "2022-04-19",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31695,8 +31763,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31758,8 +31826,8 @@
    "release": "2022-07-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31767,8 +31835,8 @@
    "release": "2022-07-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31803,8 +31871,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31848,8 +31916,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31929,8 +31997,8 @@
    "release": "2022-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31947,8 +32015,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -31992,8 +32060,8 @@
    "release": "2022-12-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32001,8 +32069,8 @@
    "release": "2022-12-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32010,8 +32078,8 @@
    "release": "2022-12-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32028,8 +32096,8 @@
    "release": "2022-05-03",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32064,8 +32132,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32082,8 +32150,8 @@
    "release": "2022-04-19",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32091,8 +32159,8 @@
    "release": "2023-04-26",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32109,8 +32177,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32118,8 +32186,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32127,8 +32195,8 @@
    "release": "2023-06-06",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32181,8 +32249,8 @@
    "release": "2023-10-24",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32190,8 +32258,8 @@
    "release": "2023-10-24",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32199,8 +32267,8 @@
    "release": "2023-10-24",
    "src": "USBC",
    "imgChecked": "2026-11-30",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32217,8 +32285,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32235,8 +32303,8 @@
    "release": "2022-07-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32244,8 +32312,8 @@
    "release": "2023-04-04",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32316,8 +32384,8 @@
    "release": "2022-09-27",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32325,8 +32393,8 @@
    "release": "2022-08-02",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Swag",
@@ -32419,8 +32487,15 @@
    "release": "2023-08-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "QR-11 Solid",
+   "rg": 2.518,
+   "diff": 0.053,
+   "mb": 0.02,
+   "kern": "I-Core 3.0 Slim",
+   "finish": "500, 1500 Siaair",
+   "kernSrc": "trackbowling.com · Grundmodell archetype · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -33330,8 +33405,16 @@
    "release": "2022-06-28",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "QR-11 Solid",
+   "rg": 2.486,
+   "diff": 0.056,
+   "mb": 0.015,
+   "kern": "I-Core 3.0",
+   "finish": "500, 1500 Siaair Micro Pad",
+   "sym": "asymmetrisch",
+   "kernSrc": "trackbowling.com · Grundmodell paragon · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -33372,8 +33455,16 @@
    "release": "2022-09-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "QR-11 Solid",
+   "rg": 2.486,
+   "diff": 0.056,
+   "mb": 0.015,
+   "kern": "I-Core 3.0",
+   "finish": "500, 1500 Siaair Micro Pad",
+   "sym": "asymmetrisch",
+   "kernSrc": "trackbowling.com · Grundmodell paragon · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -33510,8 +33601,15 @@
    "release": "2022-10-18",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "DR-6 Pearl",
+   "rg": 2.49,
+   "diff": 0.034,
+   "kern": "Regulator",
+   "finish": "500, 1000, 1500 Siaair / Factory Compound",
+   "sym": "symmetrisch",
+   "kernSrc": "trackbowling.com · Grundmodell sensor · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -33580,8 +33678,14 @@
    "release": "2022-09-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "QR-9 Solid",
+   "rg": 2.482,
+   "diff": 0.056,
+   "kern": "Stealth",
+   "finish": "500, 1000, 1500 Siaair",
+   "kernSrc": "trackbowling.com · Grundmodell stealth · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -33650,8 +33754,15 @@
    "release": "2023-08-01",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "coverstock": "QR-9 Solid",
+   "rg": 2.482,
+   "diff": 0.056,
+   "kern": "Stealth",
+   "finish": "500, 1000, 1500 Siaair",
+   "sym": "symmetrisch",
+   "kernSrc": "trackbowling.com · Grundmodell stealth · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -34025,8 +34136,8 @@
    "release": "2022-12-13",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Track Inc.",
@@ -34034,8 +34145,8 @@
    "release": "2023-05-16",
    "src": "USBC",
    "imgChecked": "2026-12-02",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Track Inc.",
@@ -34070,8 +34181,8 @@
    "release": "2022-04-12",
    "src": "USBC",
    "imgChecked": "2026-12-03",
-   "checked": "2026-12-10",
-   "noPage": 2
+   "checked": "2026-12-24",
+   "noPage": 3
   },
   {
    "brand": "Track Inc.",
@@ -34324,8 +34435,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34351,8 +34462,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34423,8 +34534,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34432,8 +34543,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34441,8 +34552,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34522,8 +34633,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34531,8 +34642,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34558,8 +34669,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34621,8 +34732,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -34630,8 +34741,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "900 Global",
@@ -35068,8 +35179,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Aloha",
@@ -35086,8 +35197,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Aloha",
@@ -35122,8 +35233,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Aloha",
@@ -35131,8 +35242,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Aloha",
@@ -35140,8 +35251,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Aloha",
@@ -35176,8 +35287,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "AMF",
@@ -35291,8 +35402,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "AMF",
@@ -35530,8 +35641,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -35567,8 +35678,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -35576,8 +35687,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -35979,8 +36090,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -35988,8 +36099,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -36015,8 +36126,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -36060,8 +36171,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -36078,8 +36189,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -36138,8 +36249,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Brunswick",
@@ -36655,8 +36766,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36715,8 +36826,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36724,8 +36835,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36742,8 +36853,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36760,8 +36871,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36778,8 +36889,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36936,8 +37047,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36990,8 +37101,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -36999,8 +37110,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37062,8 +37173,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37142,8 +37253,8 @@
    "release": "2012-12",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37151,8 +37262,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37169,8 +37280,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37178,8 +37289,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37187,8 +37298,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37215,8 +37326,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Columbia 300",
@@ -37586,8 +37697,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "DV8",
@@ -37640,8 +37751,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "DV8",
@@ -37658,8 +37769,8 @@
    "release": "2012-12",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "DV8",
@@ -37686,8 +37797,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "DV8",
@@ -37908,8 +38019,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Dyno-Thane",
@@ -37944,8 +38055,8 @@
    "release": "2012-12",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Dyno-Thane",
@@ -38033,8 +38144,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38165,8 +38276,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38201,8 +38312,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38309,8 +38420,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38350,8 +38461,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38379,8 +38490,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38406,8 +38517,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38664,8 +38775,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38691,8 +38802,8 @@
    "release": "2012-12",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38900,8 +39011,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -38989,8 +39100,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -39080,8 +39191,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Ebonite",
@@ -39226,8 +39337,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Elite (Bowlers Paradise)",
@@ -39282,8 +39393,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Elite (Bowlers Paradise)",
@@ -39336,8 +39447,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Genesis Bowling Co. LTD",
@@ -39737,8 +39848,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -39766,8 +39877,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -39967,8 +40078,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40132,8 +40243,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40151,8 +40262,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40207,8 +40318,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40320,8 +40431,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40395,8 +40506,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40404,8 +40515,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40413,8 +40524,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hammer",
@@ -40495,8 +40606,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Hell Bent",
@@ -40612,8 +40723,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Jet Bowling",
@@ -40621,8 +40732,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Jet Bowling",
@@ -40648,8 +40759,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Jet Bowling",
@@ -40729,8 +40840,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane #1",
@@ -40738,8 +40849,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane #1",
@@ -40801,8 +40912,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane #1",
@@ -40810,8 +40921,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane #1",
@@ -40936,8 +41047,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane Masters",
@@ -40945,8 +41056,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane Masters",
@@ -41008,8 +41119,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lane Masters",
@@ -41188,8 +41299,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Linds",
@@ -41197,8 +41308,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Linds",
@@ -41206,8 +41317,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lord Field",
@@ -41459,8 +41570,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Lord Field",
@@ -42037,8 +42148,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "PBA",
@@ -42046,8 +42157,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "PBS",
@@ -42759,8 +42870,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -42796,8 +42907,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -42877,8 +42988,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43040,8 +43151,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43082,8 +43193,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43118,8 +43229,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43201,8 +43312,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43239,8 +43350,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43335,8 +43446,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Roto Grip",
@@ -43535,8 +43646,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Seismic",
@@ -43589,8 +43700,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Seismic",
@@ -43616,8 +43727,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Seismic",
@@ -43634,8 +43745,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Seismic",
@@ -43643,8 +43754,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Seismic",
@@ -43670,8 +43781,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Seismic",
@@ -43724,8 +43835,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -43845,8 +43956,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -43854,8 +43965,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -43863,8 +43974,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44148,8 +44259,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44211,8 +44322,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44416,8 +44527,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44613,8 +44724,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44708,8 +44819,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44750,8 +44861,8 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44769,8 +44880,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44788,8 +44899,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44806,8 +44917,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44983,8 +45094,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -44992,8 +45103,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -45010,8 +45121,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -45046,8 +45157,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -45055,8 +45166,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -45082,8 +45193,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Storm",
@@ -45182,8 +45293,13 @@
    "release": "2013-05",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "coverstock": "Gen MC (Moderate Continuation)",
+   "rg": 2.58,
+   "diff": 0.055,
+   "kern": "DNA",
+   "kernSrc": "trackbowling.com · Grundmodell 300c · KI",
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -45215,8 +45331,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Track Inc.",
@@ -45719,8 +45835,9 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "kernNein": true,
+   "layouts": []
   },
   {
    "brand": "Track Inc.",
@@ -45783,8 +45900,8 @@
    "release": "2013-09",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Track Inc.",
@@ -45792,8 +45909,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Track Inc.",
@@ -45874,8 +45991,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -45892,8 +46009,8 @@
    "release": "2013-04",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -45910,8 +46027,8 @@
    "release": "2013-10",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -45928,8 +46045,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -45955,8 +46072,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -45964,8 +46081,8 @@
    "release": "2013-03",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -45982,8 +46099,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -46000,8 +46117,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "US Act",
@@ -46036,8 +46153,8 @@
    "release": "2013-07",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "VIA",
@@ -46108,8 +46225,8 @@
    "release": "2013-01",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Visionary",
@@ -46117,8 +46234,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Visionary",
@@ -46126,8 +46243,8 @@
    "release": "2013-06",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Visionary",
@@ -46198,8 +46315,8 @@
    "release": "2013-02",
    "src": "USBC",
    "imgChecked": "2026-12-16",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Visionary",
@@ -46207,8 +46324,8 @@
    "release": "2013-08",
    "src": "USBC",
    "imgChecked": "2026-12-15",
-   "checked": "2026-12-17",
-   "noPage": 1
+   "checked": "2026-12-24",
+   "noPage": 2
   },
   {
    "brand": "Xtreme Bowling",
@@ -46290,7 +46407,7 @@
    "name": "Aula (All Colors)",
    "release": "2026-11-24",
    "src": "USBC",
-   "imgChecked": "2026-11-24"
+   "imgChecked": "2026-12-24"
   },
   {
    "brand": "Intellitek",
@@ -46299,7 +46416,7 @@
    "src": "USBC",
    "checked": "2026-12-16",
    "noPage": 3,
-   "imgChecked": "2026-11-24"
+   "imgChecked": "2026-12-24"
   },
   {
    "brand": "DV8",
