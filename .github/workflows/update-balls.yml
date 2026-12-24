@@ -25,9 +25,15 @@ on:
 permissions:
   contents: write
 
+# Nie zwei Läufe gleichzeitig: Beide schreiben balls.json.
+concurrency:
+  group: ballliste
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-24.04
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -70,7 +76,12 @@ jobs:
         if: ${{ !inputs.diagnose }}
         run: |
           if git diff --quiet balls.json; then echo "Nichts Neues"; exit 0; fi
+          # Die Prüfungen oben stehen unter continue-on-error und halten nichts auf. Diese hier schon:
+          # Eine ungültige Liste geht nie live, der Lauf wird rot und die alte Liste bleibt.
+          node scripts/validate-balls.js
           git config user.name "balls-bot"; git config user.email "balls-bot@users.noreply.github.com"
           git add balls.json
           git commit -m "Ballliste aktualisiert"
+          git pull --rebase
+          node scripts/validate-balls.js
           git push
